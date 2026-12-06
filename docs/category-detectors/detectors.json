@@ -1,0 +1,41 @@
+[
+  {
+    "Name": "Magazines",
+    "Category": "EBOOK",
+    "NameCondition": {
+      "Kind": "Tags",
+      "Entries": "MAGAZINE, /MAG\\d+/"
+    },
+    "NotInName": [
+      {
+        "Kind": "Tags",
+        "Entries": "XXX"
+      }
+    ],
+    "Files": [
+      {
+        "Test": "MustContainOneOf",
+        "Entries": ".pdf, .epub, .cbz"
+      }
+    ]
+  },
+  {
+    "Name": "Handheld retro images",
+    "Category": "PCGAME",
+    "NameCondition": {
+      "Kind": "TagBeforeGroup"
+    },
+    "TagTable": [
+      {
+        "Tag": "GBA",
+        "Description": "Game Boy Advance",
+        "Files": ".gba"
+      },
+      {
+        "Tag": "NDS",
+        "Description": "Nintendo DS",
+        "Files": ".nds"
+      }
+    ]
+  }
+]

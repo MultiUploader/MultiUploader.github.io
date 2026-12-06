@@ -92,11 +92,10 @@ body:
   - type: dropdown
     id: felulet
     attributes:
-      label: Felület
+      label: Téma
       options:
-        - Modern – világos
-        - Modern – sötét
-        - Simple
+        - Világos
+        - Sötét
     validations:
       required: true
 

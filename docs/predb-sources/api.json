@@ -1,0 +1,18 @@
+{
+  "Name": "example-predb.org",
+  "SearchUrl": "https://example-predb.org/api/search?q={query}",
+  "ApiKeyHeader": "",
+  "Use": "CategoryAndNuke",
+  "Fields": {
+    "Results": "data",
+    "Name": "release",
+    "Section": "section",
+    "PreTime": "pretime",
+    "Nuke": "status",
+    "NukeValues": [ "1" ],
+    "NukeReason": "reason",
+    "Genre": "genre",
+    "Nfo": "nfo",
+    "PageUrl": "https://example-predb.org{url}"
+  }
+}

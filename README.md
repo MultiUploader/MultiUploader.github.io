@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="#"><img src="docs/logo_wide.png" alt="MultiUploader"></a>
+<a href="#"><img src="docs/images/logo_wide.png" alt="MultiUploader"></a>
 
 # MultiUploader <sub><sup>for nCore</sup></sub>
 
@@ -11,6 +11,7 @@
 <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/MultiUploader/MultiUploader.github.io?style=for-the-badge&logo=github&logoColor=white&label=Let%C3%B6lt%C3%A9s" alt="Letöltés"></a>
 <a href="../../releases"><img src="https://img.shields.io/github/downloads/MultiUploader/MultiUploader.github.io/total?style=for-the-badge&logo=github&logoColor=white&label=Let%C3%B6lt%C3%A9sek&color=2ea44f" alt="Letöltések"></a>
 <img src="https://img.shields.io/badge/Windows-10_%2F_11-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10/11">
+<a href="docs/linux.md"><img src="https://img.shields.io/badge/Linux-x64_%2F_arm64-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux x64/arm64"></a>
 <img src="https://img.shields.io/badge/.NET-10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET 10">
 <a href="LICENSE"><img src="https://img.shields.io/badge/Licenc-MIT_%2B_felt%C3%A9telek-blue?style=for-the-badge" alt="Licenc"></a>
 
@@ -24,13 +25,14 @@
 <a href="#-mire-van-szükséged">Mire van szükséged?</a> &nbsp;•&nbsp;
 <a href="#-beállítás-6-lépésben">Beállítás</a> &nbsp;•&nbsp;
 <a href="#-az-első-feltöltés">Első feltöltés</a> &nbsp;•&nbsp;
+<a href="#-linux">Linux</a> &nbsp;•&nbsp;
 <a href="#-kategóriák">Kategóriák</a> &nbsp;•&nbsp;
 <a href="#-haladó-beállítások">Haladó</a> &nbsp;•&nbsp;
 <a href="#-hibaelhárítás">Hibaelhárítás</a> &nbsp;•&nbsp;
 <a href="#-ismert-hibák">Ismert hibák</a> &nbsp;•&nbsp;
 <a href="#-változásnapló">Változásnapló</a>
 
-<sub>📷 Főablak (<a href="docs/main_light.png">világos</a> · <a href="docs/main_dark.png">sötét</a>) &nbsp;·&nbsp; 📷 Beállítások (<a href="docs/settings_light.png">világos</a> · <a href="docs/settings_dark.png">sötét</a>) &nbsp;·&nbsp; 🎞️ <a href="docs/sample.gif">Működés közben (GIF)</a></sub>
+<sub>📷 Főablak (<a href="docs/images/main_light.png">világos</a> · <a href="docs/images/main_dark.png">sötét</a>) &nbsp;·&nbsp; 📷 Beállítások (<a href="docs/images/settings_light.png">világos</a> · <a href="docs/images/settings_dark.png">sötét</a>) &nbsp;·&nbsp; 🎞️ <a href="docs/images/sample.gif">Működés közben (GIF)</a></sub>
 
 </div>
 
@@ -77,13 +79,13 @@ Ha feltöltesz nCore-ra, ismered a menetet: megnyitod a feltöltő oldalt, kiker
   </tr>
 </table>
 
-<p align="center"><i>Minden adat a beolvasás után szerkeszthető a programban, mielőtt bármi felmenne az oldalra.</i></p>
+<p align="center"><i>A Windowsos programban minden adat a beolvasás után szerkeszthető, mielőtt bármi felmenne az oldalra. Linuxon parancssoros változat fut, felügyelet nélkül: <a href="#-linux">Linux</a>.</i></p>
 
 <div align="center">
 
 | 🆕 Új vagy? | 🔧 Már használod? | 🆘 Elakadtál? |
 |:---:|:---:|:---:|
-| [Beállítás 6 lépésben](#-beállítás-6-lépésben) → [Első feltöltés](#-az-első-feltöltés) | [Kategóriák](#-kategóriák) · [Haladó beállítások](#-haladó-beállítások) · [Testreszabás](#-testreszabás) | [Hibaelhárítás](#-hibaelhárítás) |
+| Windows: [Beállítás 6 lépésben](#-beállítás-6-lépésben) → [Első feltöltés](#-az-első-feltöltés)<br>Linux: [Linuxos leírás](docs/linux.md) | [Kategóriák](#-kategóriák) · [Haladó beállítások](#-haladó-beállítások) · [Testreszabás](#-testreszabás) | [Hibaelhárítás](#-hibaelhárítás) |
 
 </div>
 
@@ -93,48 +95,53 @@ Ha feltöltesz nCore-ra, ismered a menetet: megnyitod a feltöltő oldalt, kiker
 
 | | Mi | Miért | Honnan |
 |:---:|---|---|---|
-| 🪟 | **Windows 10 vagy 11** | A program Windows-os asztali alkalmazás | – |
-| ⚙️ | **.NET 10 Desktop Runtime** | A program ezzel fut | Ha hiányzik, a telepítő letölti és telepíti |
+| 🪟 | **Windows 10 vagy 11** | Az asztali, ablakos program ezen fut | – |
+| 🐧 | **vagy 64 bites Linux** | A parancssoros változat ezen fut: seedbox, saját szerver, NAS, Docker | [Linuxos követelmények](docs/linux.md#-mire-van-szükséged) |
+| ⚙️ | **.NET 10** | A program ezzel fut: Windowson a Desktop Runtime, Linuxon a sima runtime | Ha hiányzik, Windowson a telepítő, Linuxon a program első indításkor letölti és telepíti |
 | 👤 | **nCore fiók** | Erre a fiókra fog feltölteni | – |
 | 🎬 | **TMDB API kulcs** *(csak filmhez/sorozathoz)* | Innen jönnek a filmadatok, ingyenes, 3 perc regisztráció | [themoviedb.org](https://www.themoviedb.org/settings/api/request) – lásd a [3. lépést](#3-tmdb-kulcs--csak-filmhez-és-sorozathoz) |
 | 🧲 | **qBittorrent 4.1 vagy újabb** *(nem kötelező)* | Ha használod, a program feltöltés után automatikusan hozzáadja a torrentet és indul a seed | [qbittorrent.org](https://www.qbittorrent.org/) |
 
 > [!NOTE]
-> Minden mást a program **maga intéz**: a beépített böngészőhöz szükséges WebView2 futtatókörnyezetet és a mintaképekhez szükséges FFmpeg-et első használatkor letölti és telepíti.
+> Minden mást a program **maga intéz**: a mintaképekhez szükséges FFmpeg-et és a MediaInfót első használatkor letölti, Windowson a beépített böngészőhöz szükséges WebView2 futtatókörnyezetet is.
 
 <br>
 
 ## 🚀 Beállítás 6 lépésben
 
 > [!TIP]
-> Kb. **10 perc**, egyszer kell megcsinálni. A sorrend számít: előbb a belépés, aztán a többi.
+> Kb. **10 perc**, egyszer kell megcsinálni. A sorrend számít: előbb a belépés, aztán a többi. Ez a rész a Windowsos programról szól; Linuxon a `setup` parancs kérdez végig mindent, lásd [Linux](#-linux).
 
 ### 1️⃣ Telepítés
 
 1. Töltsd le a legfrissebb `MultiUploader_Setup_x.x.exe` fájlt a repó [Releases](../../releases/latest) füléről.
-2. Indítsd el, Tovább → Tovább → Befejezés. A program a Start menübe kerül. Ha a gépen nincs .NET 10 Desktop Runtime, a telepítő az elején felajánlja, hogy letölti és telepíti (kb. 60 MB, a Microsoft oldaláról); **Nem** esetén a telepítő kilép.
+2. Indítsd el, Tovább → Tovább → Befejezés. A program a Start menübe kerül. Ha a gépen nincs .NET 10 Desktop Runtime, vagy a meglévőből biztonsági javítások hiányoznak, a telepítő az elején felajánlja, hogy letölti és telepíti (kb. 60 MB, a Microsoft oldaláról); **Nem** esetén a telepítő kilép.
 3. Indítsd el a MultiUploadert, majd kattints a jobb felső sarokban a **⚙️ fogaskerékre** – ez a Beállítások.
 
 > [!TIP]
 > A .NET biztonsági javításait a Windows Update hozza, ha a *Beállítások → Windows Update → Speciális beállítások* alatt a **Frissítések fogadása más Microsoft-termékekhez** be van kapcsolva. Ehhez nem kell új MultiUploader-verzió.
 
 > [!NOTE]
-> A programnak **két megjelenítési módja** van: a **Modern** (ha a képernyőn elfér, ez az alapértelmezett) és a klasszikus **Simple** felület. A leírás a Modern felületet mutatja, ahol a Simple eltér, azt külön jelzi. Hogy mi a különbség és hogyan válthatsz (a Modernben világos és sötét téma is van), lásd a [Testreszabás](#-testreszabás) részt.
+> A program világos és sötét témával is használható; a váltást lásd a [Testreszabás](#-testreszabás) részben.
 
 ### 2️⃣ Bejelentkezés nCore-ra
 
-A Beállítások ablak **Connections** oldalán az **Auth settings** kártya kell most (Simple felületen az ablak felső része).
+A Beállítások ablak **Connections** oldalán az **Auth settings** kártya kell most.
 
 <details>
 <summary>📷 <i>Képernyőkép: Beállítások ablak</i></summary>
 <br>
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/settings_dark.png"><img src="docs/settings_light.png" alt="Beállítások ablak – Connections oldal: Auth settings, qBittorrent settings" width="570"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/settings_dark.png"><img src="docs/images/settings_light.png" alt="Beállítások ablak – Connections oldal: Auth settings, qBittorrent settings" width="570"></picture></p>
 </details>
 
 1. Kattints a **`Log in via browser...`** gombra.
 2. Megnyílik egy ablak az nCore bejelentkező oldalával. Jelentkezz be úgy, ahogy szoktál.
 3. Az ablak magától bezárul, és a program **kitölti** a *nCore Username*, *nCore Cookie Password*, *nCore Passkey* és *nCore API Token* mezőket. Ezekhez nem kell hozzányúlnod.
-4. Kattints az **`Auth Test`** gombra – ha mellette **zöld OK** jelenik meg (Simple felületen zöld pipa), kész.
+4. Kattints az **`Auth Test`** gombra – ha mellette **zöld OK** jelenik meg, kész.
+
+Az API Token 60 napig érvényes. A program naponta egyszer megnézi, és a lejárata előtt 30 nappal a cookie-val magától újat kér, a régit pedig visszavonja az nCore-on. Ha ez nem sikerül (például lejárt a cookie), a napló megírja, mikor jár le, és a `Log in via browser...` a megoldás.
+
+A **`Log out`** gomb visszavonja az API Tokent az nCore-on, törli a *nCore Cookie Password*, *nCore Passkey* és *nCore API Token* mezőt (a beállításokból is), és kikapcsolja az AutoUploadot. Ha a tokent a böngésződből másoltad ki, az nCore ott is kiléptethet; ugyanez igaz a megújításra is. A cookie az nCore-on érvényes marad, mert minden eszközön ugyanaz: ha rossz kezekbe kerülhetett, változtasd meg az nCore-jelszavad.
 
 > [!IMPORTANT]
 > Belépésnél **pipáld be a „Ne léptessen ki” opciót**, különben a bejelentkezésed pár óra után lejár, és a program nem tud majd feltölteni.
@@ -144,7 +151,7 @@ A Beállítások ablak **Connections** oldalán az **Auth settings** kártya kel
 <br>
 
 * **Cookie Password:** Chrome-ban, az nCore belépő oldalán kapcsold be a `Csökkentett biztonság` opciót, lépj be, majd F12 → [itt találod](https://i.kek.sh/BwsW6ykghEC.png).
-* **API Token:** nyisd meg pl. a [Prémium](https://ncore.pro/shop) oldalt, F12 → [itt találod](https://i.kek.sh/y00g5YkHcPL.png). 60 napig érvényes.
+* **API Token:** nyisd meg pl. a [Prémium](https://ncore.pro/shop) oldalt, F12 → [itt találod](https://i.kek.sh/y00g5YkHcPL.png). 60 napig érvényes, a program a lejárata előtt magától megújítja (ilyenkor a böngésződben az nCore egyszer újra belépést kérhet).
 * **Passkey:** a profilodban, a „Saját Passkey” sorban.
 * **nCore Domain:** alapból `https://ncore.pro`, csak akkor írd át, ha más címen éred el az oldalt.
 
@@ -154,28 +161,28 @@ A mezőkbe **ne írj idézőjelet** – ha mégis, a program kitörli.
 ### 3️⃣ TMDB kulcs – csak filmhez és sorozathoz
 
 1. Regisztrálj a [themoviedb.org](https://www.themoviedb.org/signup) oldalon (ingyenes).
-2. Nyisd meg az [API igénylő oldalt](https://www.themoviedb.org/settings/api/request), válaszd a **Personal use** típust, töltsd ki az űrlapot (személyes használatra bármit írhatsz, pl. alkalmazás neve: *MultiUploader*, URL: *none*).
+2. Nyisd meg az [API igénylő oldalt](https://www.themoviedb.org/settings/api/request), az *Is the intended use of our API for personal use?* kérdésnél válaszd a **This is for my own personal use only** lehetőséget (ne a Developer kulcsot igényeld), majd töltsd ki az űrlap többi részét (bármit írhatsz, pl. alkalmazás neve: *MultiUploader*, URL: *none*).
 3. Másold ki az **API Key** *(v3 auth)* értéket.
-4. A Beállításokban nyisd meg az **Uploader settings** oldalt, kattints a **Movie/Serie** csempére, és illeszd be a kulcsot a **TMDB API Key** mezőbe. (Simple felületen: **`Movie/Serie Uploader settings`** gomb alul, majd **`Submit`**.)
+4. A Beállításokban nyisd meg az **Uploader settings** oldalt, kattints a **Movie/Serie** csempére, és illeszd be a kulcsot a **TMDB API Key** mezőbe.
 
 Kulcs nélkül csatlakozáskor a program megkérdezi, használod-e a film- és sorozatfeltöltést TMDB nélkül. Ha igen, működik, csak a találatok pontatlanabbak (a TMDB-ből nem jön magyar cím és leírás); ha nem, a film/sorozat feltöltés ki van kapcsolva. Auto upload módban nem kérdez, ott kulcs nélkül ki van kapcsolva.
 
 <details>
 <summary>📷 <i>Képernyőkép: Movie/Serie settings</i></summary>
 <br>
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/movie_settings_dark.png"><img src="docs/movie_settings_light.png" alt="Uploader settings › Movie/Serie – TMDB API Key mező" width="570"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/movie_settings_dark.png"><img src="docs/images/movie_settings_light.png" alt="Uploader settings › Movie/Serie – TMDB API Key mező" width="570"></picture></p>
 </details>
 
 ### 4️⃣ A két mappa
 
-A Beállítások **Folders & logging** oldalán (Simple felületen az *Other settings* részben):
+A Beállítások **Folders & logging** oldalán:
 
 | Mező | Mit adj meg | Példa |
 |---|---|---|
 | 📁 **Torrents folder** | A mappa, ahol a feltöltendő `.torrent` fájlok vannak | `E:\Feltöltendő` |
 | 📂 **Torrent data folder** | A mappa, ahol a letöltött release-ek **mappái** vannak (a program ezekben keresi az NFO-t és a videót/könyvet a mintaképekhez) | `E:\Torrentek` |
 
-**💽 Több meghajtó – több mappa:** mindkettőből több mappát is megadhatsz, pl. `E:\Torrentek` és `F:\Torrentek`. Modern felületen a mező egy lista: az **`Add`** gombbal tallózva veszel fel újat, a **`Remove`** kiveszi a kijelöltet, dupla kattintással lecserélheted a sort. Simple felületen a mező egy sorban, `; `-vel elválasztva mutatja a mappákat (ha nem fér ki, fölé víve látszik a teljes lista), rákattintva pedig egy kis ablak nyílik **`Add…`**, **`Change…`** és **`Remove`** gombbal. Ugyanaz a mappa kétszer nem vehető fel (a kis- és nagybetű, illetve a záró `\` nem számít).
+**💽 Több meghajtó – több mappa:** mindkettőből több mappát is megadhatsz, pl. `E:\Torrentek` és `F:\Torrentek`. A mező egy lista: az **`Add`** gombbal tallózva veszel fel újat, a **`Remove`** kiveszi a kijelöltet, dupla kattintással lecserélheted a sort. Ugyanaz a mappa kétszer nem vehető fel (a kis- és nagybetű, illetve a záró `\` nem számít).
 
 * A program minden *Torrents folder* `.torrent` fájljait beolvassa, és release-enként megkeresi, melyik *Torrent data folder*-ben van a release mappája (egyfájlos release-nél a fájlja). Utána minden lépés – mintakép, MediaInfo, NFO, a kliensnek átadás, a törlés – a release saját mappáját használja.
 * A *Torrents folder*-ek sorrendje csak azt dönti el, hová kerül a programban készített `.torrent` (**`Read & Create torrent(s)`**): az első elérhető mappába. A data folderek sorrendje nem számít.
@@ -200,7 +207,7 @@ A Beállítások **Folders & logging** oldalán (Simple felületen az *Other set
 
 ### 5️⃣ Torrent kliens – nem kötelező
 
-Feltöltés után a program letölti az nCore-ról a kész torrentet, és kétféleképpen adhatja át a kliensnek: a qBittorrent **WebUI**-ján keresztül, vagy egy **figyelt mappába** (*Watch folder*) mentve. A Beállítások ablak első megnyitásakor megkérdezi, melyiket választod (*Do you want to use qBittorrent WebUI…?*): **Yes** → a `qBittorrent settings` doboz él, **No** → az `Optional settings without qBittorrent`; a másik doboz *Disabled by User!* jelzést kap (Modernben összecsukódik, csak a fejléce látszik, Simple felületen kiszürkül). Később a letiltott doboz **`Use this`** gombjával válthatsz át rá, majd **`Save settings`** – a program ilyenkor újracsatlakozik.
+Feltöltés után a program letölti az nCore-ról a kész torrentet, és kétféleképpen adhatja át a kliensnek: a qBittorrent **WebUI**-ján keresztül, vagy egy **figyelt mappába** (*Watch folder*) mentve. A Beállítások ablak első megnyitásakor megkérdezi, melyiket választod (*Do you want to use qBittorrent WebUI…?*): **Yes** → a `qBittorrent settings` doboz él, **No** → az `Optional settings without qBittorrent`; a másik doboz *Disabled by User!* jelzést kap (összecsukódik, csak a fejléce látszik). Később a letiltott doboz **`Use this`** gombjával válthatsz át rá, majd **`Save settings`** – a program ilyenkor újracsatlakozik.
 
 **🧲 qBittorrent – mindkét módhoz** (*Eszközök → Beállítások… → Letöltések*):
 
@@ -211,7 +218,7 @@ Feltöltés után a program letölti az nCore-ról a kész torrentet, és kétf�
 <details>
 <summary>📷 <i>Képernyőkép: qBittorrent – Letöltések</i></summary>
 <br>
-<p align="center"><img src="docs/qbittorrent_downloads.png" alt="qBittorrent Beállítások – Letöltések: Torrent tartalom elrendezése, Ne induljon el automatikusan a letöltés" width="570"></p>
+<p align="center"><img src="docs/images/qbittorrent_downloads.png" alt="qBittorrent Beállítások – Letöltések: Torrent tartalom elrendezése, Ne induljon el automatikusan a letöltés" width="570"></p>
 </details>
 
 **🌐 qBittorrent WebUI-val** – `qBittorrent settings` doboz:
@@ -222,8 +229,8 @@ Feltöltés után a program letölti az nCore-ról a kész torrentet, és kétf�
 
 1. qBittorrentben: *Eszközök → Beállítások… → Web UI*, pipáld be a **Webes felhasználói felület (Távoli vezérlés)** opciót.
 2. Jegyezd meg a **Port**ot, a *Hitelesítés* részben adj meg **Felhasználónevet** és **Jelszót**, majd **OK**. Ha a qBittorrent ugyanezen a gépen fut, elég bepipálni a **Hitelesítés mellőzése a helyi gépen lévő klienseknél** opciót – ilyenkor felhasználónév és jelszó nem kell.
-3. A MultiUploaderben írd be a **WebUI URL** (`http://localhost:<port>`, ha a qBittorrent másik gépen fut, annak IP-címével), **Username** és **Password** mezőket (a hitelesítés mellőzésénél ez a kettő üresen maradhat). A **Done category** és **Working category** mezőt hagyd üresen – ezek nem szükségesek, lásd [Haladó beállítások](#-haladó-beállítások).
-4. Kattints a **`qBittorrent Test`** gombra – zöld OK (Simple felületen zöld pipa) = jó. Ha a qBittorrent alapértelmezett mentési útvonala eltér a *Torrent data folder*-től, a program felajánlja, hogy átírja – válaszd a **Yes**-t. (Ezt csak egy data foldernél kérdezi.)
+3. A MultiUploaderben írd be a **WebUI URL** (`http://localhost:<port>`, a qBittorrent alapportja 8080; ha a qBittorrent a helyi hálózat egy másik gépén fut, annak IP-címével vagy nevével). Ha a WebUI az interneten van (például bérelt seedboxon), csak `https://` cím fogadható el: `http://`-n a program oda nem küldi el a jelszót. Utána töltsd ki a **Username** és **Password** mezőt (a hitelesítés mellőzésénél ez a kettő üresen maradhat). A **Done category** és **Working category** mezőt hagyd üresen – ezek nem szükségesek, lásd [Haladó beállítások](#-haladó-beállítások).
+4. Kattints a **`qBittorrent Test`** gombra – zöld OK = jó. Ha a qBittorrent alapértelmezett mentési útvonala eltér a *Torrent data folder*-től, a program felajánlja, hogy átírja – válaszd a **Yes**-t. (Ezt csak egy data foldernél kérdezi.)
 
 A program hash-ellenőrzés nélkül adja hozzá a torrentet (a fájlok már a helyükön vannak), így **azonnal indul a seed**.
 
@@ -233,7 +240,7 @@ A program hash-ellenőrzés nélkül adja hozzá a torrentet (a fájlok már a h
 <details>
 <summary>📷 <i>Képernyőkép: qBittorrent – Web UI</i></summary>
 <br>
-<p align="center"><img src="docs/qbittorrent_webui.png" alt="qBittorrent Beállítások – Web UI: Webes felhasználói felület, Port, Felhasználónév, Jelszó" width="570"></p>
+<p align="center"><img src="docs/images/qbittorrent_webui.png" alt="qBittorrent Beállítások – Web UI: Webes felhasználói felület, Port, Felhasználónév, Jelszó" width="570"></p>
 </details>
 
 **📁 Figyelt mappával** – `Optional settings without qBittorrent` doboz:
@@ -243,12 +250,12 @@ A program hash-ellenőrzés nélkül adja hozzá a torrentet (a fájlok már a h
 
 A program feltöltés után `<torrent azonosító>.torrent` néven ide menti a kész torrentet, a qBittorrent felveszi, ellenőrzi a meglévő fájlokat, és indul a seed. Más kliens (uTorrent, Deluge…) is így használható: a saját figyelt mappáját add meg.
 
-**Több data foldernél** minden data folderhez saját watch folder tartozik, és a program a feltöltött torrentet a release data folderéhez tartozóba menti. Modern felületen a dobozban data folderenként egy sor van (*Torrent data folder* → *Watch folder*), a watch folder mezőre kattintva tallózhatsz. Simple felületen a *Watch folders* mező egy sorban mutatja a párokat (pl. `E:\Torrentek\watch; F:\Torrentek → (not set)`), rákattintva egy kis ablakban adhatod meg őket. Minden data folderhez kötelező watch foldert választani, különben a beállítás nem menthető. A qBittorrentben mindegyik watch foldert külön vedd fel a **Torrentek automatikus hozzáadása innen** résznél, és mindegyiknél a hozzá tartozó data folder legyen a mentési hely. Más klienssel ez csak akkor működik, ha az is több figyelt mappát kezel, mindegyiket saját mentési hellyel.
+**Több data foldernél** minden data folderhez saját watch folder tartozik, és a program a feltöltött torrentet a release data folderéhez tartozóba menti. A dobozban data folderenként egy sor van (*Torrent data folder* → *Watch folder*), a watch folder mezőre kattintva tallózhatsz. Minden data folderhez kötelező watch foldert választani, különben a beállítás nem menthető. A qBittorrentben mindegyik watch foldert külön vedd fel a **Torrentek automatikus hozzáadása innen** résznél, és mindegyiknél a hozzá tartozó data folder legyen a mentési hely. Más klienssel ez csak akkor működik, ha az is több figyelt mappát kezel, mindegyiket saját mentési hellyel.
 
 <details>
 <summary>📷 <i>Képernyőkép: qBittorrent – figyelt mappa</i></summary>
 <br>
-<p align="center"><img src="docs/qbittorrent_watch_folder.png" alt="qBittorrent Beállítások – Letöltések: Alapértelmezett mentési útvonal, Torrentek automatikus hozzáadása innen" width="570"></p>
+<p align="center"><img src="docs/images/qbittorrent_watch_folder.png" alt="qBittorrent Beállítások – Letöltések: Alapértelmezett mentési útvonal, Torrentek automatikus hozzáadása innen" width="570"></p>
 </details>
 
 **🚫 Ha egyiket sem akarod:** hagyd üresen, a program akkor is feltölt, csak a seedet kézzel kell indítanod.
@@ -264,7 +271,7 @@ Kattints a **`Save settings`** gombra. Kész – a program használatra kész! �
 ```mermaid
 flowchart LR
     A[📁 .torrent fájlok<br/>a Torrents folderben] --> B[🔍 <b>Read</b>]
-    B --> C[🏷️ Kategória + nuke<br/>NFO-link · név és fájlok<br/>predb · xREL · srrDB · Corrupt-Net]
+    B --> C[🏷️ Kategória + nuke<br/>NFO-link · név és fájlok<br/>predb · xREL · srrDB]
     C --> D[🌐 Adatgyűjtés<br/>fent van-e már · IMDb · TMDB<br/>Steam · GOG · Epic · itch.io · Big Fish…]
     D --> E[👀 Ellenőrzöd,<br/>javítod ha kell]
     E --> F[💾 <b>Save</b>]
@@ -277,14 +284,14 @@ A számok a főablak képén lévő jelölőkre utalnak – nyisd le:
 <details>
 <summary>📷 <i>Képernyőkép: főablak a lépések számaival</i></summary>
 <br>
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/main_dark.png"><img src="docs/main_light.png" alt="MultiUploader főablak – 1 Beállítások, 2 Read, 3 lista, 4 képek és leírás, 5 Save, 6 Upload, 7 napló" width="900"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/main_dark.png"><img src="docs/images/main_light.png" alt="MultiUploader főablak – 1 Beállítások, 2 Read, 3 lista, 4 képek és leírás, 5 Save, 6 Upload, 7 napló" width="900"></picture></p>
 </details>
 
 1. ⚙️ **Beállítások** (fogaskerék) – ezt már megcsináltad fent.
 2. 🔍 **`Read`** – a program beolvassa a *Torrents folder*ek összes `.torrent` fájlját, kikeresi hozzájuk az adatokat a netről, és megnézi, nincs-e már fent az oldalon. Ha egy release-hez nincs NFO, megkérdezi, letöltse-e a pre-adatbázisból vagy az [srrDB](https://www.srrdb.com/)-ről; ha nem biztos a kategóriában, egy kis ablakban rákérdez. Ha egy release több helyen is megvan, egy ablakban megkérdezi, melyiket használja (lásd [A két mappa](#4-a-két-mappa)).
-3. 📋 **A beolvasott release-ek listája** – kattints egyre, és a jobb oldalon megjelenik minden, amit a program összegyűjtött róla. A **Tab** / **Shift+Tab** a következő / előző release-re lép, a lista végéről körbe az elejére; csak az éppen használt listán belül mozog (a *Torrents* és a *Ready* lista között – Simple felületen a két lista között – nem ugrik át). Ha egy release-t ki akarsz venni, jobb klikk → **Remove from the list** – a program előtte megerősítést kér, a **No** mindent úgy hagy. Ugyanebben a jobb klikkes menüben adhatod meg vagy cserélheted az IMDb-azonosítót (*Add / Change IMDb ID*), a játék azonosítóját (*Add / Change GameID*), zenénél és könyvnél a műfajt (*Add / Change genre*), állíthatod vissza az előző azonosítót (*Reset to previous ID*), és szerkesztheted az infobar címeit (*Edit infobar titles*). A több helyen talált release-nél itt vonhatod vissza a helyválasztást is (*Choose location again*).
+3. 📋 **A beolvasott release-ek listája** – kattints egyre, és a jobb oldalon megjelenik minden, amit a program összegyűjtött róla. A **Tab** / **Shift+Tab** a következő / előző release-re lép, a lista végéről körbe az elejére; csak az éppen használt listán belül mozog (a *Torrents* és a *Ready* lista között nem ugrik át). Ha egy release-t ki akarsz venni, jobb klikk → **Remove from the list** – a program előtte megerősítést kér, a **No** mindent úgy hagy. Ugyanebben a jobb klikkes menüben adhatod meg vagy cserélheted az IMDb-azonosítót (*Add / Change IMDb ID*), a játék azonosítóját (*Add / Change GameID*), zenénél és könyvnél a műfajt (*Add / Change genre*), állíthatod vissza az előző azonosítót (*Reset to previous ID*), és szerkesztheted az infobar címeit (*Edit infobar titles*). A több helyen talált release-nél itt vonhatod vissza a helyválasztást is (*Choose location again*).
 4. 👀 **Nézd át, javítsd ha kell** – a három mintakép és az infobar kép (jobb klikk → saját kép), a leírás (szabadon szerkeszthető), a kategória legördülő.
-5. 💾 **`Save selected`** (vagy `Save All`, ha mind jó) – a release átkerül a feltöltendők közé: a lista alján a **Ready** fülre (Simple felületen a bal alsó listába). A release-ek a beolvasás sorrendjében kerülnek át, és a program ebben a sorrendben is tölti fel őket. Az **`Undo selected`** a kijelölt mentett release-t visszateszi a beolvasottak közé.
+5. 💾 **`Save selected`** (vagy `Save All`, ha mind jó) – a release átkerül a feltöltendők közé: a lista alján a **Ready** fülre. A release-ek a beolvasás sorrendjében kerülnek át, és a program ebben a sorrendben is tölti fel őket. Az **`Undo selected`** a kijelölt mentett release-t visszateszi a beolvasottak közé.
 6. 🚀 **`Upload torrent(s)`** – a program egyesével feltölti őket (köztük legalább 5 mp szünettel), majd a kész torrentet átadja a kliensnek vagy a figyelt mappába teszi.
 7. 📜 **Napló** – itt látod, mi történik, és ha valami nem sikerül, itt írja ki, miért.
 
@@ -297,8 +304,34 @@ A számok a főablak képén lévő jelölőkre utalnak – nyisd le:
 <details>
 <summary>🎞️ <b>Nézd meg működés közben</b> – <i>egy teljes beolvasás és feltöltés animált GIF-en (14 MB)</i></summary>
 <br>
-<p align="center"><kbd><img src="docs/sample.gif" alt="MultiUploader működés közben"></kbd></p>
+<p align="center"><kbd><img src="docs/images/sample.gif" alt="MultiUploader működés közben"></kbd></p>
 </details>
+
+<br>
+
+## 🐧 Linux
+
+Linuxon a MultiUploader ablak nélküli, parancssoros program seedboxra, saját szerverre vagy NAS-ra, Dockerrel is. Főleg AutoUpload módban fut, és ugyanazokat a döntéseket hozza, mint a Windowsos program AutoUpload módban: ugyanaz a kategória, feltöltési név, leírás és infohash. Ami közben elakad, azt a terminálos kézi mód (`interactive`) kérdezi meg.
+
+```sh
+tar xf MultiUploader_Linux_x64_x.x.tar.gz
+./multiuploader/multiuploader setup
+```
+
+A csomag a [Releases](../../releases/latest) fülön van (x64, és kísérleti jelleggel arm64). Root nem kell, a `setup` sorban kérdez végig mindent: titkok védelme, mappák, qBittorrent, nCore-belépés, folyamatos futás (systemd vagy cron). Ha valami nem működik, a `multiuploader doctor` megmondja, mi a baj.
+
+| | |
+|---|---|
+| 🐳 **Docker** | Kész image x64-re és arm64-re, NAS-ra (Synology, Unraid, QNAP) ez a legegyszerűbb. |
+| 🔄 **Átállás Windowsról** | A `config import-windows` átveszi a beállításokat; a titkokat újra meg kell adni. |
+| ⬆️ **Frissítés** | A `self-update` csak a kiadó aláírásával ellenőrzött csomagot telepít, és megvárja a futó feltöltést. |
+| ✋ **Kézi mód** | Ugyanazokat a kérdéseket teszi fel, mint a Windowsos program, de a leírás, az extra mezők és a képek nem szerkeszthetők, a kategória utólag nem írható át. |
+
+A [Kategóriák](#-kategóriák) szabályai Linuxon is ugyanazok. A Windowsos ablakok és gombok helyett ott a `setup` és a `config set` parancs használható, a beállítások neveit a `config get` listázza.
+
+A README-ben szereplő `%AppData%\MultiUploader` Linuxon a `~/.config/MultiUploader` mappa, a napló és az `ERROR.log` viszont a `~/.local/state/MultiUploader` mappában van.
+
+**Teljes leírás: [docs/linux.md](docs/linux.md)** (követelmények, telepítés, parancsok, Docker, eltávolítás, eltérések a Windowsos programtól).
 
 <br>
 
@@ -307,13 +340,30 @@ A számok a főablak képén lévő jelölőkre utalnak – nyisd le:
 A kategóriát a program ebben a sorrendben állapítja meg – az első forrás dönt, amelyik biztosat mond:
 
 1. **Játék-link az NFO-ban** (Steam, GOG, Epic, itch.io, Big Fish) → játék.
-2. **A release neve és a torrent fájllistája** – amit pre-adatbázis nélkül is el lehet dönteni: `MDVDR` / `MVID` / `MBLURAY` jelölés → zene; évad/epizód vagy dátum a névben videófájlokkal, illetve évszám + felbontás → film/sorozat (a zenei `-Év-ReleaseCsoport` végződés kivétel); `XXX` + `IMAGESET`, illetve `XXX` jelölés videófájlokkal → XXX; csak hangfájlok → zene; `EBOOK` a névben vagy könyvfájlok → könyv; mobil telepítő → mobil; konzol jelölés (`NSW`, `PS4`, `XBOX`…) → konzol játék; `GOG` a névben vagy a *Game Uploader settings*-ben boltra rendelt release-csoport → PC játék.
-3. **Pre-adatbázisok:** [predb.club](https://predb.club) → [predb.net](https://predb.net) → [xREL](https://www.xrel.to) → [srrDB](https://www.srrdb.com/) (ha ott van IMDb-azonosítója → film/sorozat) → [Corrupt-Net](https://pre.corrupt-net.org/) szekció. A pre oldal szekcióját a torrent tartalmához méri: ha zenének mondja, de nincs benne hangfájl, nem fogadja el.
+2. **A release neve és a torrent fájllistája** – amit pre-adatbázis nélkül is el lehet dönteni: `MDVDR` / `MVID` / `MBLURAY` jelölés → zene; évad/epizód vagy dátum a névben videófájlokkal, illetve évszám + felbontás → film/sorozat (a zenei `-Év-ReleaseCsoport` végződés kivétel); forrásjelölés (`BDRip`, `x264`…) vagy `COMPLETE`/`PAL`/`NTSC` + `DVD5`/`DVD9` csak videóval vagy lemezképpel → film/sorozat (a minta, a proof és a felirat nem számít más tartalomnak); `XXX` + `IMAGESET`, `XXX` jelölés videófájlokkal, illetve `[Hentai]` előtag → XXX; csak hangfájlok → zene; `BOOKWARE` → program (csak könyvfájlokkal könyv); `EBOOK` a névben vagy könyvfájlok → könyv; mobil telepítő → mobil; konzol jelölés (`NSW`, `PS4`, `XBOX`…) → konzol játék, a játék videói mellett is, ha konzolos fájlok (`PARAM.SFO`, `EBOOT.BIN`, `sce_sys`, `.nsp`…) vannak benne; a crack fájljai (`steam_emu.ini`, `steam_api*.rne`/`.cdx`, `tenoke.ini`), `GOG` a névben vagy a *Game Uploader settings*-ben boltra rendelt release-csoport → PC játék.
+   A név alapján talált kategóriát a program csak akkor fogadja el, ha a fájllista alátámasztja, és semmi nem mond neki ellent (például egy „film” crack fájllal, telepítővel vagy csak hangfájlokkal). A tömörített fájl (`rar`, `zip`, `7z`) önmagában nem alátámasztás. Ha a név és a fájlok alapján több kategória is szóba jön, nem a szabályok sorrendje dönt: ez is ellentmondás. Az `XXX` jelölésű release-ből soha nem lesz automatikusan film. Ellentmondás vagy bizonytalanság esetén a pre-adatbázisok döntenek. Ezek a szabályok a Beállításokban kapcsolhatók ki és be, szerkeszthetők és bővíthetők (lásd lent: *Category detection*).
+3. **Pre-adatbázisok:** [predb.club](https://predb.club) *(csak saját API-kulccsal, lásd lent)* → [predb.net](https://predb.net) → a saját PreDB-források *(a sorrend állítható, lásd lent)* → [xREL](https://www.xrel.to) → [srrDB](https://www.srrdb.com/) (ha ott van IMDb-azonosítója → film/sorozat). A pre oldal szekcióját a torrent tartalmához méri: ha zenének mondja, de nincs benne hangfájl, nem fogadja el.
 4. Ha egyik sem tud semmit, egy kis ablakban **rákérdez** (auto upload módban kihagyja a release-t).
 
 Ha a Beállítások → *Other settings* → **Category selection** értéke *Manual*, a program minden release-nél megmutatja ezt az ablakot, és kiemeli benne az automatikusan talált kategóriát – elég jóváhagyni, vagy másikat választani. Auto upload módban ilyenkor is az automatikus kategória marad.
 
-Ha rosszul sorolná be, beolvasás után szabadon átváltható. Minden besorolt release-t **nuke-ra is ellenőriz** – a pre-adatbázisban és a Corrupt-Neten –, a nuked release-t felajánlja törlésre; a visszavont nuke („unnuke”) nem számít nuke-nak. **Minden kategóriában** feltölthetsz saját infobar képet vagy mintaképet (jobb klikk a képen); az infobar képet a program méretre igazítja.
+**predb.club API-kulcs** *(nem kötelező)*: 2026 novembere óta a predb.club API-ja csak saját kulccsal válaszol. Kulcs nélkül a program nem kérdezi a predb.club-ot, a pre-kategóriát, a nuke-ot és a műfajt a predb.net adja. Kulcsot a [predb.club/signup](https://predb.club/signup) regisztráció után a [predb.club/account](https://predb.club/account) oldalon lehet kérni. A Beállításokban a **PreDB API settings** oldalon a predb.club sorában az **Add API key** (megadott kulcsnál **Change API key**) gomb nyit egy kis ablakot a kulcsnak (a **Get API key** gomb a fiókoldalt nyitja meg). A kulcs **egy IP-címhez kötött**: csak arról a nyilvános IPv4-címről működik, amelyhez a predb.club-on kötötted. A mellette lévő **What is my IP** gomb megmutatja és a vágólapra teszi a gép mostani nyilvános IP-jét (az [ipify](https://www.ipify.org) szolgáltatástól kérdezi le) – ezt kell a kulcshoz beállítani. A beírt kulcsot a program a predb.club-nál ellenőrzi, és a mezőnél jelzi, elfogadta-e: elfogadott kulcsnál zöld visszaigazolás, elutasításnál sárga figyelmeztetés jelenik meg. A predb.club nem árulja el, miért utasít el egy kulcsot: ilyenkor vagy rossz, illetve törölt a kulcs, vagy másik IP-hez van kötve – az üzenet ezért mindkettőt említi, a mostani IP-vel együtt. Ha a predb.club feltöltés közben utasítja el a kulcsot, a program abban a munkamenetben a többi PreDB-forrással megy tovább, és a napló narancs sora megírja a mostani IP-t; ablakot nem nyit, és a kulcsot nem törli. A sikeres ellenőrzés (a Beállítások mezője vagy Linuxon a `doctor`) után ugyanaz a kulcs újra használatba kerül. Változó (dinamikus vagy NAT/CGNAT mögötti) IP mellett a kulcsot minden IP-váltás után át kell állítani a predb.club-on, ezért leginkább fix IP-s gépen (seedbox, szerver) érdemes megadni.
+
+**PreDB API settings**: a Beállítások *Other settings* fölötti oldalán vannak a PreDB-források. A sorszám mutatja, milyen sorrendben kérdezi őket a program (1., 2., …), amíg valamelyik kategóriát nem ad. Alapból fent a két beépített (predb.club, predb.net), alattuk a saját források; a sorrend a nyilakkal átrendezhető, a **Reset order** gomb a két beépítettet az alap sorrendben visszateszi felülre, a saját források alattuk maradnak. A kulcsot igénylő forrás (például a predb.club) kulcs nélkül **Off**, és a kulcs megadásakor magától bekapcsol. Forrásonként legördülő mezőkből tudod kiválasztani, mire használja: **Category and nuke** (kategória és nuke), **Category only** (csak kategória – annál a forrásnál kimarad a nuke-ellenőrzés, erre figyelmeztetés is utal) vagy **Off** (kikapcsolva). Ha egy forrás nem ad nuke-adatot, nincs *Category and nuke* választás, és a sor alatti jelzés mutatja, hogy onnan csak kategória jön. Nuke miatt a program soha nem küld külön kérést: a nuke csak a kategória miatt úgyis lekért találatból jön. Ha egy bekapcsolt forrás tartósan nem válaszol, a beolvasás végén sárga naplósor javasolja a kikapcsolását. A Modern felület alsó állapotsorában a **PreDB** jelző mutatja a források állapotát: *Working* (zöld, minden bekapcsolt forrás működik), *Partly down* (sárga, valamelyik nem működik, például tartósan hibás, vagy elutasította a kulcsot), *Down* / *Off* (piros, egyik sem működik, illetve mind ki van kapcsolva), az első lekérés előtt pedig *Not checked yet*; ráállva kiírja, mi a gond.
+
+Saját forrást az **Add source** gombbal veheted fel. A szerkesztő lépésenként enged: előbb egy HTTPS keresési URL-t kell beilleszteni, amelyben egy teljes release-név szerepel (például `https://api.pelda.org/search?q=Valami.Release.2024-CSOPORT`): a **Detect fields** gomb a release-nevet `{query}`-re cseréli, lekéri a választ, és felajánlja a mezőket (találatlista, release-név, section, pre-idő, nuke, nuke oka, műfaj, NFO-link, release-oldal) mintaértékekkel; ezeket a lekérés után legördülő mezőkből tudod módosítani (előtte a mezők nem szerkeszthetők, és ha a keresési URL változik, újra le kell kérni). Ha az oldal API-kulcsot kér, az HTTP-fejlécben vagy az URL-ben `{apikey}` helyén küldhető. A nuke-mezőt a program csak egy megadott nuke-olt release-ből ismeri fel; ha nem biztos benne, üresen hagyja. A release-oldal linkje a weboldal címére mutat (a keresési URL elején álló `api.` aldomain nélkül), az előnézet a teljes linket is mutatja – ha mégsem jó, a *Release page* mezőben átírható. Az **Import source** gomb egy `api.json` fájlból vesz fel egy vagy több forrást (API-kulcsot nem importál, azt az **Edit** gombbal kell megadni); a hiányos, nem HTTPS és a már szereplő keresési című forrásokat kihagyja, és kiírja, mennyit vett fel. Sablon és leírás: [docs/predb-sources](docs/predb-sources/README.md).
+
+**Category detection**: a fenti 2. lépés szabályai a Beállítások *Category detection* oldalán felismerőkként látszanak. A sorszám mellett a név, a kategória és a jelek: ✎ módosított beépített, ⬆ a beépítettnek újabb változata jött, ★ saját felismerő. Mindegyik egyenként kikapcsolható. A sorrend nem számít: minden bekapcsolt felismerő lefut, és ha más-más kategóriát mondanak, a pre-adatbázisok döntenek.
+
+- A ⚙ gomb a **szerkesztőt** nyitja: név, a release-név feltétele, *Not in the release name* (ha ezek közül bármi szerepel a névben, a felismerő nem számít), beépített névellenőrzések és fájlfeltételek. A saját fájllal rendelkező tagok (például a retro platformok) listában látszanak: az **Add tag** és a sor ⚙ gombja külön ablakot nyit (*Tag*, *Description*, *Files*), a kuka törli a sort; az **Add tag** mellett a tagok száma látszik (*Tags: 7*). A **Try it** csak ezt az egy felismerőt próbálja ki egy beírt névre és fájllistára. A változtatást a szerkesztő **Save** gombja menti (a gomb csak hiánytalan felismerőnél aktív), és rögtön a beállításfájlba is írja, a **Save settings** ehhez nem kell. Csak a szerkesztett felismerőt írja be: a listán végzett, még nem mentett változtatások (kapcsoló, törlés, Reset, Import) továbbra is a **Save settings**-re várnak, így ablakbezárással mentés nélkül visszavonhatók. Ha mentés nélkül lépsz ki a szerkesztőből, a program rákérdez, eldobja-e a változtatásokat. Az új, még nem mentett felismerőnél a **Cancel** bezárja a szerkesztőt, a mentett sajátnál a **Delete** törli.
+- A beépített felismerő **kategóriája nem változtatható**, mert a kategória fájlvédelme hozzá tartozik. Más kategóriához a **Copy as new** készít belőle saját másolatot. Néhány beépített név-minta (például az epizódjel vagy a dátum) csak kikapcsolható, a többi része ott is szerkeszthető.
+- A **New detector** saját felismerőt hoz létre. Kötelező a név, a kategória és legalább egy feltétel; ami hiányzik, a kártya alján látszik. Ha egy címke egy másik kategóriájú, bekapcsolt felismerőben is szerepel, a szerkesztő figyelmeztet.
+- A program csak a **gyáritól való eltérést** menti, így frissítéskor a beépítettek javításai megérkeznek. Ha egy általad módosított beépítettnek újabb változata jön, a szerkesztő megmutatja, miben tér el a tiéd, és választhatsz: **Use the new version** vagy **Keep mine**.
+- A **Reset** rákérdez, és minden beépítettet visszaállít. A saját felismerők csak akkor törlődnek, ha bepipálod az *Also delete my own detectors* jelölőnégyzetet.
+- Az **Export** és az **Import** JSON-fájllal viszi át a saját felismerőket másik gépre vagy Linuxra. Sablon és leírás: [docs/category-detectors](docs/category-detectors/README.md).
+- A **Test a release** kártya egy beírt névre (fájllistával vagy anélkül), egy `.torrent` fájlra vagy egy mappára lefuttatja a teljes kategórialáncot, és lépésenként kiírja, mi döntött. Az NFO-linket csak mappánál nézi. Linuxon ugyanez a `detectors` paranccsal megy (lásd [docs/linux.md](docs/linux.md)).
+
+Ha rosszul sorolná be, beolvasás után szabadon átváltható. Ha a release-t a pre-adatbázisban találja meg, **nuke-ra is ellenőrzi**: a nuked release-t felajánlja törlésre; a visszavont nuke („unnuke”) nem számít nuke-nak. **Minden kategóriában** feltölthetsz saját infobar képet vagy mintaképet (jobb klikk a képen); az infobar képet a program méretre igazítja.
 
 **nCore-szabályok:** beolvasáskor a program azt is megnézi, nem tiltja-e a release-t az nCore feltöltési szabályzata – XviD/DivX videó, x265 1080p alatt vagy 1080p-ben HDR/Dolby Vision nélkül (a Blu-ray anime kivétel), 2160p nem x265-tel, `.ts`/`.m2ts` fájl Blu-ray lemezszerkezeten kívül, NFO nélküli 480p (az anime kivétel), RAR-okra bontott release (csak PC játék és program RIP-nél megengedett), Early Access / Alpha / Beta (a GOG kivétel) és demó játék, XXX SD, 128 kbps alatti MP3. Ilyenkor megmutatja az okokat, és választhatsz: **`Upload anyway`** vagy **`Delete .torrent file`**; auto upload módban kihagyja a release-t. A `.txt` könyvet és a jelszóval védett PDF-et kérdés nélkül kihagyja, a naplóban jelzi.
 
@@ -342,10 +392,11 @@ Ha rosszul sorolná be, beolvasás után szabadon átváltható. Minden besorolt
   Ha az IMDb-n nincs értékelés, az értékelés `0` lesz (ahogy az nCore-on is), a TVmaze pontszáma nem kerül a helyére. Az nCore IMDb-segédje (`imdb_movie` ajax) csak akkor fut, ha az IMDb nem válaszol, vagy ha egy műfajnak nincs magyar neve – ilyenkor csak a műfajokat kéri onnan. A műfajok nCore-os magyar neveit a program tanulja is: 30 naponta egyszer (és minden ilyen segéd-lekérésnél) összeveti az IMDb műfajait az nCore szavaival, az eltérést eltárolja (`%AppData%\MultiUploader\imdb-genres.json`) és a naplóban jelzi – a beépített szótárt nem kell kézzel frissíteni.
 * Az NFO-ban talált egyéb linkeket (TVmaze, TheTVDB, Rotten Tomatoes, mafab, port.hu, MyAnimeList, Netflix) is beteszi a feltöltésbe.
 * Ha az IMDb magyar címe egyezik a release nevével, az infobarba az angol cím kerül eredeti/magyar címként. Az eredeti (nem angol) címmel ellátott release-nél magyar cím nélkül az eredeti/magyar címhez is az angol cím kerül, ahogy az nCore szabályzatának példája mutatja (*Burlacii: Foc în paradis*: – / Bachelors: Fire in Paradise / Bachelors: Fire in Paradise). Ehhez a TMDB-nek ismernie kell a mű nem angol eredeti nyelvét; enélkül az eredeti cím marad a mezőben.
-* **3 mintakép** a film elejéről (alapból a hossz 5, 7 és 9%-ánál; évadpack esetén az első epizódból). A *Thumbnail picture's settings*-ben állítható a helyük, a fekete/fehér kockák kiszűrése, hogy kerüljön-e **6 véletlen kép** a leírásba, és hogy egyszerre hány ffmpeg mintakép készülhessen (*Parallel ffmpeg snapshots*, alapértelmezés 3, 1 és 8 között) – ez utóbbi a film és a lemez terhelését osztja be, nem a képek számát. HEVC videónál a kockát a videókártya dekódolja. Az *FFmpeg for the thumbnails* beállításban választható, melyik FFmpeg töltődjön le: a **Full** (~60 MB, alapértelmezés) a HDR10, HLG és Dolby Vision filmek mintaképét a videókártyán SDR-re képezi le (libplacebo, Vulkan), így az eredetihez hű színeket ad; az **Essentials** (~35 MB, kisebb letöltés) ezt nem tudja, ezért azokon a filmeken a mintakép fakó, a Dolby Vision Profile 5-ösöknél lila-zöld. Normál (SDR) videónál a kettő ugyanazt a képet adja.
-* A leírásba kerülő képek a kek.sh-ra töltődnek. Ha a kek.sh nem válaszol, és a *Thumbnail picture's settings* jobb oldali oszlopában (Modern felületen az **API keys (optional)** kártyán) meg van adva egy ingyenes **imgbb API Key**, a képek az imgbb-re kerülnek. A kulcs nem kötelező; nélküle minden a régi módon megy.
+* **3 mintakép** a film elejéről (alapból a hossz 5, 7 és 9%-ánál; évadpack esetén az első epizódból). A *Thumbnail picture's settings*-ben állítható a helyük, a fekete/fehér kockák kiszűrése, hogy kerüljön-e **6 véletlen kép** a leírásba, és hogy egyszerre hány ffmpeg mintakép készülhessen (*Parallel ffmpeg snapshots*, alapértelmezés 3, 1 és 8 között) – ez utóbbi a film és a lemez terhelését osztja be, nem a képek számát. HEVC videónál a kockát a videókártya dekódolja. A HDR10, HLG és Dolby Vision filmek mintaképét a program a videókártyán SDR-re képezi le (libplacebo, Vulkan), így az eredetihez hű színeket ad. A Dolby Vision Profile 5-ös filmek színeit, ha a videókártyás leképezés nem sikerül, a processzoron állítja helyre a videóba ágyazott Dolby Vision-adatokból; ha ezek hiányoznak vagy sérültek, a kép lila-zöld marad, és a napló jelzi. Ez MPEG-TS-ben (`.ts`, `.m2ts`) és Dolby Vision-jelölés nélküli fájlnál is működik (ffmpeg-gel remuxolt fájlnál a jelölés gyakran hiányzik): a program ilyenkor a képkockák Dolby Vision-adataiból ismeri fel a Profile 5-öt; ha a fájl semmilyen Dolby Vision-adatot nem hordoz, nem ismeri fel. Ha a felismerés nem dönthető el (például a fájl nem kulcskockával kezdődik, és az első 10 másodpercben sincs dekódolható képkocka), a napló ezt jelzi, a mintakép nyers marad, Linuxon Vulkan nélkül pedig a program HDR-ként kezeli: a „kihagyás” beállítás mellett a release visszamarad. Ha a videó nem elemezhető vagy nem ad hosszt, a program a videó elejéről készít nyers mintaképeket (figyelmeztetéssel, HDR- és Dolby Vision-kezelés nélkül, ezért a színük hibás lehet); ilyenkor a „kihagyás” beállítás sem tartja vissza a release-t. Ha semmilyen képkocka nem dekódolható, a release mintakép nélkül kerül feltöltésre.
+* A mintaképek formátuma a *Thumbnail format* beállításban választható (a **Format and size limits** kártyán): az **Automatic (recommended)** (alapértelmezés) veszteségmentes PNG-ként küldi őket, és csak akkor JPEG-ként, ha a feltöltés nagyobb lenne az *nCore upload limit*-nél (alapértelmezés 50 MB) – ez például a 8K-s VR-videóknál fordul elő. A JPEG mindig a legjobb még beférő minőségű: 100-as minőséggel kezd, és csak ha így nem fér bele, lépcsőzetesen csökkenti (95, 90, 80, 70, végül 60); az **Always PNG** a korlát fölött is PNG-t küld, az **Always JPEG** minden feltöltést kisebbé tesz. Ha a feltöltés így is a korlát fölött marad, a napló figyelmeztet, mert az nCore valószínűleg elutasítja.
+* A leírásba kerülő képek a kek.sh-ra töltődnek. Ha a kek.sh nem válaszol, és a *Thumbnail picture's settings* jobb oldali oszlopában (az **API keys (optional)** kártyán) meg van adva egy ingyenes **imgbb API Key**, a képek az imgbb-re kerülnek. A kulcs nem kötelező; nélküle minden a régi módon megy. Ha a kép mellett megadod a saját kek.sh-fiókod **kek.sh API Key**-ét is (ugyanott, az imgbb-kulcs fölött), a képek a fiókodba kerülnek, és a program a fiókból olvassa ki a csomagod fájlméret-korlátját, ezért kulccsal a *kek.sh picture limit* sor el is tűnik. A kulcs nem kötelező: nélküle a program névtelenül tölt fel, a *kek.sh picture limit*-tel (alapértelmezés 5 MB; ezt használja akkor is, ha a fiók épp nem olvasható). Az e korlát alatti kép PNG-ként megy a kek.sh-ra. Ha nagyobb, vagy a kek.sh nem fogadja, imgbb-kulccsal PNG-ként az imgbb-re küldi, ha belefér az *imgbb picture limit*-be (alapértelmezés 32 MB). Ha a PNG-t egyik sem vette át, ugyanígy JPEG-ként próbálja, a korlátba még beférő legjobb minőségben (100-tól 60-ig); egy szolgáltatás ugyanazt a képet csak egyszer kapja. Ami JPEG-ként sem fér egyik korlát alá sem, kimarad, és a napló szól róla, ahogy arról is, ha egy kép feltöltése nem sikerült.
 * Ha egy megadott opcionális API-kulcsot (Google Books, imgbb) a szolgáltatás elutasít, a program abban a munkamenetben nélküle megy tovább, és egyszer szól: kézi módban megkérdezi, törölje-e a kulcsot a beállításokból; AutoUpload alatt egy OK-gombos ablak jelzi, ami nem állítja meg a feltöltést.
-* **Technikai infó** opcionálisan a leírásba: hangsávok, feliratok nyelve – magyarra fordítva vagy bekérve.
+* **Technikai infó** opcionálisan a leírásba: hangsávok, feliratok nyelve – magyarra fordítva vagy bekérve. A beépített listában nem szereplő nyelvnevet a **Movie/Serie** beállítások **Translate language names online?** opciójával online fordítók fordítják le, ebben a sorrendben próbálva: Google, Microsoft, Yandex, Bing. A TMDB és a Google Books műfajait a program ettől az opciótól függetlenül ugyanígy fordítja.
 * **Nem scene release** (saját rip, NFO nélkül): bekapcsolható (*Movie/Serie settings* → *Turn on uploads without NFO?*), csak kézi beolvasással – auto upload módban nem –, és csak akkor, ha a torrentben kizárólag `.mkv`, `.avi`, `.mp4` vagy `.wmv` videó és felirat van; lemezkép (pl. DVD ISO) vagy DVD-mappa nem lehet benne. Ha nincs NFO, a program megkérdezi, hogy keressen-e hozzá, vagy a saját MediaInfójával töltse fel; ez utóbbinál maga generálja a MediaInfót, bekéri a címet és a torrent nevét, filmnél **sample fájlt** is készít – a scene szokását követve külön `sample` mappába (a *Sample create options* szerint, a megadott méret fölötti fájloknál). HD filmnél 2 GB fölött az nCore szabálya kötelezővé teszi: ha a sample nem sikerül, a program megkérdezi, próbálja-e újra, töltse-e fel nélküle, vagy törölje a `.torrent` fájlt. Megadhatsz IMDb- vagy TVmaze-linket: ilyenkor pontos találattal egészíti ki az adatokat, és ha sportesemény, magától sorozat kategóriába kerül, generált epizódszám nélkül, sport-infobarral. Sporteseménynek a TVmaze *Sports* műsorait veszi, és ha a TVmaze nem ismeri (pl. UFC), akkor az olyan IMDb-tételt, amely tévéműsor/-epizód/-különkiadás/-film, a műfajai között ott a *Sport*, és mellette legfeljebb *Action* szerepel (a pankrációs gálák ilyenek) – a sportfilmek, -vígjátékok és -dokumentumfilmek más műfajt is hordoznak, azok filmek maradnak. Ha IMDb-link nélkül az infobar adatait (címek, év, ország, rendező, szereplők) magad írod be, azok maradnak: az adatbázisok csak az üresen hagyott mezőket töltik ki, és ha mást találnak, a naplóban narancs sor jelzi. Ha a magyar cím megegyezik az angollal, az nCore szabálya szerint csak az *Angol cím* marad kitöltve. Link nélkül a beírt cím alapján keres az IMDb-n, a TVmaze-en és a TMDB-n (a release-névre épülő srrDB / xREL / JustWatch itt értelemszerűen kimarad).
 
 <details>
@@ -407,7 +458,7 @@ Ha egy release-nél jobb klikkel (*Change IMDb ID*) kézzel adod meg az IMDb-azo
 * **Nyelv automatikusan** (magyar / külföldi) a release nevéből.
 * **Műfaj:** a pre oldalról; ha az NFO-ban ISBN van, a Google Books kategóriái magyarra fordítva kiegészítik; magazinnál és képregénynél a release nevéből; ha egyik sem ad, bekéri.
 * **ISBN** (az NFO-ból) alapján a Google Books-ról leírást (író, cím, kiadás dátuma) és – ha nincs más – borítót is tölt *(kikapcsolható)*. Ha a Google nem ad adatot, az Open Library-ból próbálja (cím, író, kiadás éve, borító – műfajt onnan nem vesz át).
-* **Google Books API kulcs** *(nem kötelező)*: kulcs nélkül a program minden felhasználója a Google közös napi keretén osztozik, ami gyakran elfogy, és ilyenkor az ISBN-adat üres marad. Saját, ingyenes kulccsal napi 1000 lekérés jár: a [Google Cloud Console](https://console.cloud.google.com/apis/library/books.googleapis.com)-ban hozz létre egy projektet, engedélyezd a *Books API*-t, majd a *Credentials* alatt készíts egy API kulcsot, és illeszd be a Beállítások **Uploader settings** oldalán az **Ebook** csempe **Google Books API Key** mezőjébe (Simple felületen: **`Ebook Uploader settings`** gomb). Ha a kulcs hibás, a program kulcs nélkül is megpróbálja.
+* **Google Books API kulcs** *(nem kötelező)*: kulcs nélkül a program minden felhasználója a Google közös napi keretén osztozik, ami gyakran elfogy, és ilyenkor az ISBN-adat üres marad. Saját, ingyenes kulccsal napi 1000 lekérés jár: a [Google Cloud Console](https://console.cloud.google.com/apis/library/books.googleapis.com)-ban hozz létre egy projektet, engedélyezd a *Books API*-t, majd a *Credentials* alatt készíts egy API kulcsot, és illeszd be a Beállítások **Uploader settings** oldalán az **Ebook** csempe **Google Books API Key** mezőjébe. Ha a kulcs hibás, a program kulcs nélkül is megpróbálja.
 * **Mintaképek** automatikusan: PDF, EPUB, CBZ, CBR, FB2, MOBI, AZW, AZW3, PRC, DOCX, XPS, OXPS, HTM, HTML.
 * MOBI / AZW / AZW3 / PRC fájlból a borítót infobar képnek is használja.
 * `.txt` könyvet és jelszóval védett PDF-et nem tölt fel (nCore-szabály), a naplóban jelzi.
@@ -492,26 +543,17 @@ Ebben a módban a *Read* és a listák le vannak tiltva, a főablakon piros feli
 ## 🌍 Testreszabás
 
 <details>
-<summary>🎨 <strong>Megjelenés: Modern vagy Simple felület, világos vagy sötét téma</strong></summary>
+<summary>🎨 <strong>Megjelenés: világos vagy sötét téma</strong></summary>
 <br>
 
-A programnak két megjelenítési módja van:
-
-* **Modern** *(alapértelmezett, ha elfér)* – kártyás elrendezés, átméretezhető panelek, oldalsávos Beállítások ablak, **világos** vagy **sötét** témával. A leírás képei ezt mutatják.
-* **Simple** – a klasszikus, egy ablakba rendezett régi felület.
-
-Első indításkor a program a fő monitorhoz választ: ha a Modern ablak legkisebb mérete (1100×720, a Windows skálázásával együtt) nem fér el a képernyőn a tálca nélkül, a **Simple** lesz az alapértelmezett. Ilyen például egy 1280×720-as, vagy egy 150%-os skálázású 1920×1080-as kijelző.
-
-Váltani a Beállítások → *Other settings* → *Appearance* kártyán lehet (Simple felületen a Beállítások ablak **Interface** sorában): az **Interface** sorban a felületet, alatta a **Theme** sorban a témát. A Theme sor csak akkor látszik, ha az Interface sorban a Modern van kiválasztva, mert a téma csak a Modern felületre vonatkozik. A téma mentéskor azonnal átvált, a felület váltásához újra kell indítani a programot – mentéskor rákérdez.
-
-<p align="center"><img src="docs/main_simple.png" alt="MultiUploader főablak Simple felülettel" width="900"></p>
+A téma a Beállítások → *Other settings* → *Appearance* kártya **Theme** sorában váltható (**Light** / **Dark**), és mentéskor azonnal átvált, újraindítás nélkül.
 </details>
 
 <details>
 <summary>🗣️ <strong>A program szövegének lefordítása</strong></summary>
 <br>
 
-A program nyelvenként egy fájlt olvas a `%AppData%\MultiUploader\Languages\` mappából, a neve `language_<kód>.json`, ahol a kód a nyelv kódja (pl. `hu`, `fr`, `de`, `pt-BR`). Alapból csak a `language_en.json` van ott, a program **összes** megjelenített szövegével, angolul: ablakfeliratok (`AblakNév.vezérlőNév.Text`), üzenetek, menük, tooltipek (`UiText.`), napló- és értesítő szövegek (`StaticLogStrings.`).
+A program nyelvenként egy fájlt olvas a `%AppData%\MultiUploader\Languages\` mappából, a neve `language_<kód>.json`, ahol a kód a nyelv kódja (pl. `hu`, `fr`, `de`, `pt-BR`). Alapból csak a `language_en.json` van ott, a program **összes** megjelenített szövegével, angolul: ablakfeliratok (`AblakNév.vezérlőNév.Text`), üzenetek, menük, tooltipek (`UiText.`), napló- és értesítő szövegek (`StaticLogStrings.`), valamint a Linuxos parancssori változat kiírásai (`CliText.`).
 
 1. Nyisd meg a `%AppData%\MultiUploader\Languages\` mappát, és másold le a `language_en.json`-t a nyelved kódjával, pl. `language_hu.json`, `language_fr.json`.
 2. Fordítsd le az **értékeket** (a `:` utáni részt) – a kulcsokhoz ne nyúlj. A `{0}`, `{1}` jelöléseket **hagyd meg** (ide kerül pl. a release neve) – a mondatban mozgathatod, de egyet sem hagyhatsz el és újat sem adhatsz hozzá.
@@ -541,18 +583,20 @@ Hibás szerkesztésnél a beépített alapértelmezésre esik vissza, a fájlt s
 
 | Tünet | Mit nézz meg |
 |---|---|
-| 🔴 `Auth Test` piros | Lejárt a cookie – nyomj újra a `Log in via browser...` gombra, **„Ne léptessen ki”** pipával. Az API Token 60 naponta lejár, ilyenkor is ez a megoldás. |
+| 🔴 `Auth Test` piros | Lejárt a cookie – nyomj újra a `Log in via browser...` gombra, **„Ne léptessen ki”** pipával. Az API Tokent a program magától megújítja; ha ez nem sikerült (a napló jelzi), ilyenkor is ez a megoldás. |
 | 🎬 Filmnél nincs adat / TMDB hiba | Nincs vagy rossz a TMDB API kulcs a *Movie/Serie Uploader settings*-ben – a **v3** kulcs kell. |
 | 📖 Könyvnél nincs ISBN-adat | Elfogyott a Google Books közös napi kerete – adj meg saját, ingyenes kulcsot az **Ebook** beállítások **Google Books API Key** mezőjében (lásd a *Könyv* részt). |
 | 🔁 „Már fent van” – pedig nincs | A program pontos release-névre keres. Nézd meg az oldalon; ha tényleg nincs fent, kapcsold ki az *Exist checking* pipát erre a beolvasásra. |
 | 🖼️ Nincs mintakép | A *Torrent data folder* rossz, vagy a release mappája nincs benne – a program nem találja a videófájlt. |
+| 🎞️ Az FFmpeg nem töltődik le | Töltsd le kézzel a [gyan.dev](https://www.gyan.dev/ffmpeg/builds/)-ről (a *full* buildet), és a `bin` mappája tartalmát másold a `%AppData%\MultiUploader\Tools` mappába (Linuxon a `~/.cache/MultiUploader/Tools` mappába, a [BtbN-buildből](https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/latest)). A teljes `bin` mappa kell, ne csak az `ffmpeg` és az `ffprobe`: a *shared* buildek a mellettük lévő DLL-ek nélkül el sem indulnak (ezt a napló is jelzi). Ha a Tools mappában nincs FFmpeg, a program a PATH-on találtat használja. Amint a letöltés újra sikerül, a program a saját letöltésére cseréli. |
 | ⚙️ A program el sem indul, a Windows a .NET Desktop Runtime letöltését ajánlja | A .NET 10 Desktop Runtime hiányzik vagy megsérült – telepítsd (újra) a *.NET Desktop Runtime* x64-es változatát [innen](https://dotnet.microsoft.com/download/dotnet/10.0). |
 | 🌐 A böngészős belépés hibaüzenettel leáll (WebView2) | A WebView2 futtatókörnyezet hiányzik, és a program nem tudta telepíteni – töltsd le [innen](https://developer.microsoft.com/microsoft-edge/webview2/), vagy töltsd ki kézzel a mezőket. |
 | 🎯 Rossz IMDb egy sorozathoz | *Add static imdb with Movie's/Serie's name* beállítás – lásd a Film/Sorozat kategóriánál. |
-| ❓ Bármi más | A főablak alsó naplója és a `%AppData%\MultiUploader` mappa hibafájljai megmondják, hol akadt el. |
+| 🐧 Linuxon nem indul vagy nem tölt fel | Futtasd a `multiuploader doctor` parancsot: átnézi a beállításokat, a titkokat, az nCore- és qBittorrent-kapcsolatot, az FFmpeg-et és a MediaInfót. Ha az AutoUpload magától leállt, a [Linuxos leírás](docs/linux.md) megmondja, mi a teendő. |
+| ❓ Bármi más | A főablak alsó naplója és a `%AppData%\MultiUploader` mappa hibafájljai (Linuxon a `~/.local/state/MultiUploader` mappa) megmondják, hol akadt el. |
 
 > [!NOTE]
-> Ha olyat találsz, ami **nem jó**, nem az **nCore szabályai szerint** lett feltöltve, vagy az alkalmazás **valamit hibásan talált meg** – nyiss egy [[Issue](../../issues)]-t! A leírással és ha lehet, az `%AppData%\MultiUploader` hibafájljaival együtt segíted a javítást.
+> Ha olyat találsz, ami **nem jó**, nem az **nCore szabályai szerint** lett feltöltve, vagy az alkalmazás **valamit hibásan talált meg** – nyiss egy [[Issue](../../issues)]-t! A leírással és ha lehet, az `%AppData%\MultiUploader` (Linuxon a `~/.local/state/MultiUploader`) hibafájljaival együtt segíted a javítást.
 
 <br>
 
@@ -571,7 +615,61 @@ Hibás szerkesztésnél a beépített alapértelmezésre esik vissza, a fájlt s
 ## 📝 Változásnapló
 
 <details>
-<summary>🆕 <strong>4.3</strong> – a legutóbbi kiadás változásai</summary>
+<summary>🆕 <strong>5.0</strong> – a legutóbbi kiadás változásai</summary>
+
+### [5.0]
+
+#### Added
+
+- Linux version (x64, and an experimental arm64 package): a command-line AutoUpload for servers and seedboxes with the same recognition and upload logic as on Windows. Commands: setup, autoupload (systemd user service or cron), interactive, doctor, config, login, predb, detectors, skipped-torrents and a signed self-update; a Docker image is available too. See docs/linux.md
+- Category detection page in the Settings: the category rules are editable detectors (name tags and file conditions) with a release tester and an editor; the settings file stores only what differs from the built-in detectors
+- PreDB API settings page: the PreDB source list can be extended with the API of other PreDB sites, by hand or from an api.json file; the order and the use (Category and nuke / Category only / Off) can be set for every source
+- predb.club: optional, IP-bound API key; without a key predb.club is not queried and predb.net gives the data
+- Thumbnail picture's settings: thumbnail format (Automatic / Always PNG / Always JPEG), size limits for the nCore upload, kek.sh and imgbb, and an optional kek.sh API key; the whole upload request is measured before it is sent, and too big pictures fall back to JPEG
+- Dolby Vision Profile 5 thumbnails without Vulkan: the colours are restored on the CPU from the Dolby Vision data of the video
+- Exist check, own nCore upload: with the qBittorrent WebUI the program checks whether the torrent already seeds and adds it for seeding when it does not; before reading, a confirmed own upload is removed only from the working category and its files are kept
+- A request that is already being fulfilled: AutoUpload uploads the torrent once more without the request, interactive mode asks (Skip / Upload without the request)
+- Same-title games: the candidate confirmed by the NFO is chosen automatically, and the chooser has a View NFO button
+- Retro platform releases (NEOGEO, Amiga, Atari, Mega-CD, Saturn, Dreamcast and others) with the platform's ROM or disc image are PC games, RIP or ISO by their files
+- FFmpeg: when the download fails, a copy placed by hand in the Tools folder (or the one on the PATH) is used until the download works again
+- Log out asks for confirmation
+
+#### Changed
+
+- The Simple interface and the Modern/Simple switch are removed: Modern is the only interface, it fits a 1280x672 working area, and smaller screens get a tighter layout. Going back to 4.x with a settings file written by 5.0 is not supported
+- The category is decided locally when the file list supports the rule matched by the release name; the PreDB sources are asked only when the local decision is uncertain (nuke, pre date, genre and NFO link still come from them)
+- FFmpeg: the Full/Essentials selector is removed, Windows always downloads the Full build, so HDR and Dolby Vision thumbnails always get the GPU tone mapping
+- The Corrupt-Net source is removed
+- Season pack length: every episode is added up, with a 30 second limit for each
+- List switcher: the Ready list is shown after Save All, the Torrents list after Read
+- Settings: the category detector and external service rows are switched with a toggle, and the window opens without flicker
+- A failed sample and rule-violating content: Enter no longer deletes the .torrent file (the first choice is Try again and Skip for now)
+- Movie/Serie settings: the translation option names the online translation services it uses
+- An NFO download failure and a translation service outage are log lines, not ERROR.log entries; an NFO over 2 MiB is skipped; an NFO's port.hu or mafab.hu link and the API links are followed only to their own host
+- "Still working on" appears only after a silent interval, and the orange lines get a [WARNING] tag in the log file
+- Torrent processing, FFmpeg start, NFO reading and settings reading run off the UI thread, and less of the main window is repainted when the selection changes
+- Bump FFMpegCore to 6.0.0, TMDbLib to 4.0.0, SharpCompress to 0.50.12, Polly.Core to 8.9.1, NJsonSchema to 11.6.2, SkiaSharp to 4.158.0 and WebView2 to 1.0.4370.26
+
+#### Fixed
+
+- Layout defects at 125%, 150% and 175% display scaling (drop-downs, list rows, wrapped captions), blurred rounded borders, and main window button rows of different widths
+- A restored window lost the border strip at its top; the log fell apart after minimizing and some warnings were not coloured
+- Update: an earlier downloaded installer that is still open no longer stops the download
+- An srrDB error and an unreadable settings file are handled properly
+- Steam: an empty system requirements block; itch.io: a rate-limited request is repeated with the cookie of the answer, and the limit is reported as such
+- A question opening in the background belongs to the main window
+- The picture right-click menus could start a second operation while another one was running on the item
+- Delayed exit: the list switcher stays usable, and the Ready list is shown during the upload
+- Long AutoUpload runs: the slowly growing internal lists are bounded
+- FFmpeg: a package with a 256 MiB LZMA2 dictionary can be extracted, and a picture read from the FFmpeg pipe is not lost when FFmpeg exits
+- A retro release with PLUS N TRAINER gets a game description; the whole Hungarian subtitle entry is highlighted
+- An unreadable subfolder is reported at every processing that walks it
+- More than a hundred smaller fixes found by whole-project reviews (qBittorrent, AutoUpload, secrets, categories, lock files, sessions, picture upload)
+
+</details>
+
+<details>
+<summary>🗂️ <strong>Korábbi verziók</strong> – 4.3 … 1.0</summary>
 
 ### [4.3]
 
@@ -606,11 +704,6 @@ Hibás szerkesztésnél a beépített alapértelmezésre esik vissza, a fájlt s
 - The file paths in a torrent's file list and the fallback torrent name are checked to stay inside the release folder
 - After saving, clicking another torrent showed the category, description and images of the saved one
 - Modern interface: a window shown again after missing or wrong data (game ID, IMDb ID, movie and music info) collapsed to a few pixels
-
-</details>
-
-<details>
-<summary>🗂️ <strong>Korábbi verziók</strong> – 4.2 … 1.0</summary>
 
 ### [4.2]
 
