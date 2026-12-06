@@ -1,8 +1,10 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <item>
-  <version>4.3.0.0</version>
-  <url>https://github.com/MultiUploader/MultiUploader.github.io/releases/download/4.3/MultiUploader_Setup_4.3.exe</url>
+  <version>5.0.0.0</version>
+  <url>https://github.com/MultiUploader/MultiUploader.github.io/releases/download/5.0/MultiUploader_Setup_5.0.exe</url>
   <changelog>https://multiuploader.github.io/changelog.html</changelog>
   <mandatory>false</mandatory>
-  <checksum algorithm="SHA256">570322a27637a6f4ab79e48e83950275ef36ceb0b8bbc341b1c4311b3ced15dd</checksum>
+  <checksum algorithm="SHA256">b30efb78364b226cddfffcae58698240c36e8cc00c6721be1ebb93e875872a5b</checksum>
+  <linux-x64>https://github.com/MultiUploader/MultiUploader.github.io/releases/download/5.0/MultiUploader_Linux_x64_5.0.tar.gz</linux-x64>
+  <linux-arm64>https://github.com/MultiUploader/MultiUploader.github.io/releases/download/5.0/MultiUploader_Linux_arm64_5.0.tar.gz</linux-arm64>
 </item>
