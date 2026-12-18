@@ -85,7 +85,7 @@ Ha feltöltesz nCore-ra, ismered a menetet: megnyitod a feltöltő oldalt, kiker
 
 | 🆕 Új vagy? | 🔧 Már használod? | 🆘 Elakadtál? |
 |:---:|:---:|:---:|
-| Windows: [Beállítás 6 lépésben](#-beállítás-6-lépésben) → [Első feltöltés](#-az-első-feltöltés)<br>Linux: [Linuxos leírás](docs/linux.md) | [Kategóriák](#-kategóriák) · [Haladó beállítások](#-haladó-beállítások) · [Testreszabás](#-testreszabás) | [Hibaelhárítás](#-hibaelhárítás) |
+| Windows: [Beállítás 6 lépésben](#-beállítás-6-lépésben) → [Első feltöltés](#-az-első-feltöltés)<br>🎬 [A beállító varázsló mozgóképen](docs/images/setup_wizard.gif)<br>Linux: [Linuxos leírás](docs/linux.md) | [Kategóriák](#-kategóriák) · [Haladó beállítások](#-haladó-beállítások) · [Testreszabás](#-testreszabás) | [Hibaelhárítás](#-hibaelhárítás) |
 
 </div>
 
@@ -117,6 +117,8 @@ Ha feltöltesz nCore-ra, ismered a menetet: megnyitod a feltöltő oldalt, kiker
 1. Töltsd le a legfrissebb `MultiUploader_Setup_x.x.exe` fájlt a repó [Releases](../../releases/latest) füléről.
 2. Indítsd el, Tovább → Tovább → Befejezés. A program a Start menübe kerül. Ha a gépen nincs .NET 10 Desktop Runtime, vagy a meglévőből biztonsági javítások hiányoznak, a telepítő az elején felajánlja, hogy letölti és telepíti (kb. 60 MB, a Microsoft oldaláról); **Nem** esetén a telepítő kilép.
 3. Indítsd el a MultiUploadert. Az első indításkor egy beállító varázsló (*first-time setup*) végigvezet a lenti lépéseken: nyelv és téma, nCore-belépés, mappák, torrent kliens, kulcsok, feltöltők, automatizálás. Ha bezárod, a következő indításkor újra jön; mindent a jobb felső sarok **⚙️ fogaskerekével** (Beállítások) is megadhatsz. A lenti lépések a Beállítások ablakról szólnak, a varázslóban ugyanezek a mezők vannak.
+
+<p align="center"><kbd><img src="docs/images/setup_wizard.gif" alt="A beállító varázsló az első indításkor"></kbd></p>
 
 > [!TIP]
 > A .NET biztonsági javításait a Windows Update hozza, ha a *Beállítások → Windows Update → Speciális beállítások* alatt a **Frissítések fogadása más Microsoft-termékekhez** be van kapcsolva. Ehhez nem kell új MultiUploader-verzió.
