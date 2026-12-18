@@ -118,7 +118,11 @@ Ha feltöltesz nCore-ra, ismered a menetet: megnyitod a feltöltő oldalt, kiker
 2. Indítsd el, Tovább → Tovább → Befejezés. A program a Start menübe kerül. Ha a gépen nincs .NET 10 Desktop Runtime, vagy a meglévőből biztonsági javítások hiányoznak, a telepítő az elején felajánlja, hogy letölti és telepíti (kb. 60 MB, a Microsoft oldaláról); **Nem** esetén a telepítő kilép.
 3. Indítsd el a MultiUploadert. Az első indításkor egy beállító varázsló (*first-time setup*) végigvezet a lenti lépéseken: nyelv és téma, nCore-belépés, mappák, torrent kliens, kulcsok, feltöltők, automatizálás. Ha bezárod, a következő indításkor újra jön; mindent a jobb felső sarok **⚙️ fogaskerekével** (Beállítások) is megadhatsz. A lenti lépések a Beállítások ablakról szólnak, a varázslóban ugyanezek a mezők vannak.
 
+<details>
+<summary>🎬 <i>Mozgókép: a beállító varázsló</i></summary>
+<br>
 <p align="center"><kbd><img src="docs/images/setup_wizard.gif" alt="A beállító varázsló az első indításkor"></kbd></p>
+</details>
 
 > [!TIP]
 > A .NET biztonsági javításait a Windows Update hozza, ha a *Beállítások → Windows Update → Speciális beállítások* alatt a **Frissítések fogadása más Microsoft-termékekhez** be van kapcsolva. Ehhez nem kell új MultiUploader-verzió.
