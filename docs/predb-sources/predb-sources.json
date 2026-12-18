@@ -1,0 +1,20 @@
+[
+  {
+    "Name": "ngp.re",
+    "SearchUrl": "https://ngp.re/api/v1/releases?q={query}&exact=1",
+    "ApiKeyHeader": "Authorization",
+    "Use": "CategoryAndNuke",
+    "Fields": {
+      "Results": "data",
+      "Name": "name",
+      "Section": "section",
+      "PreTime": "time",
+      "Nuke": "nuke",
+      "NukeValues": [],
+      "NukeReason": "nuke.reason",
+      "Genre": "genre",
+      "GenreSeparators": "/",
+      "PageUrl": "{url}"
+    }
+  }
+]

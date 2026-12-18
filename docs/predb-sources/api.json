@@ -12,6 +12,7 @@
     "NukeValues": [ "1" ],
     "NukeReason": "reason",
     "Genre": "genre",
+    "GenreSeparators": "/",
     "Nfo": "nfo",
     "PageUrl": "https://example-predb.org{url}"
   }
